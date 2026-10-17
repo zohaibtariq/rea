@@ -11,6 +11,8 @@ import os
 import socket
 from typing import Any, Optional, Protocol, Sequence
 
+import utils.transport
+import utils.session
 BAD_ADDRESSES = (-1, 0xFFFFFFFFFFFFFFFF, None)
 # The native label setter truncates NSString names at this UTF-16 extent.
 HOPPER_SYMBOL_NAME_UTF16_UNITS = 1024
